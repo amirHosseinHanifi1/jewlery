@@ -1,0 +1,8 @@
+<svg width="600" height="200" xmlns="http://www.w3.org/2000/svg">
+ <g id="Layer_1">
+  <title>Layer 1</title>
+  <line fill="none" stroke="#FFF" x1="15" y1="15" x2="15" y2="185" id="svg_1"/>
+  <line fill="none" stroke="#ffffff" x1="585" y1="15" x2="585" y2="185" id="svg_2"/>
+ </g>
+
+</svg>

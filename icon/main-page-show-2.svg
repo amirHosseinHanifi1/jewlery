@@ -1,0 +1,8 @@
+<svg width="600" height="100" xmlns="http://www.w3.org/2000/svg">
+ <g>
+  <title>Layer 1</title>
+  <line fill="none" stroke="#FFF" x1="0" y1="0" x2="600" y2="0" id="svg_1" stroke-linejoin="undefined" stroke-linecap="undefined" transform="rotate(180, 300, 2.84217e-14)"/>
+  <line fill="none" stroke="#FFF" x1="300" y1="100" x2="300" y2="0" id="svg_2" stroke-linejoin="undefined" stroke-linecap="undefined" transform="rotate(180, 300, 50)"/>
+ </g>
+
+</svg>

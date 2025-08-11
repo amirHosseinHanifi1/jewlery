@@ -1,0 +1,11 @@
+<svg width="600" height="180" xmlns="http://www.w3.org/2000/svg">
+
+ <g>
+  <title>Layer 1</title>
+  <g transform="rotate(180, 300, 90)" id="svg_9">
+   <line transform="rotate(180, 300, 2.84217e-14)" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_1" y2="0" x2="600" y1="0" x1="0" stroke="#FFF" fill="none"/>
+   <line transform="rotate(180, 300, 50)" stroke-linecap="undefined" stroke-linejoin="undefined" id="svg_2" y2="0" x2="300" y1="100" x1="300" stroke="#FFF" fill="none"/>
+   <ellipse transform="rotate(180, 300, 140)" ry="40" rx="40" id="svg_4" cy="140" cx="300" stroke="#FFF" fill="none"/>
+  </g>
+ </g>
+</svg>
