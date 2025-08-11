@@ -22,6 +22,18 @@ CSS STRUCTURE:
 2. GENERAL TYPOGRAPHY
 
 --------------------------------------------------------------*/
+@font-face {
+    font-family: "BYekan";
+    src: 
+        url(../font/BYekan-webfont.eot) format(eot),
+        url(../font/BYekan-webfont.woff) format(woff),
+        url(../font/BYekan-webfont.ttf) format(truetype);
+    
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
   --heading-font: "Marcellus", Roboto, sans-serif;
   --heading-font-weight: 400;
@@ -38,8 +50,8 @@ body {
   --bs-body-color: #8f8f8f;
   --bs-body-color-rgb: 143, 143, 143;
 
-  --bs-primary: #8C907E;
-  --bs-secondary: #6c757d;
+  --bs-primary: gold;
+  --bs-secondary: #7d7d7d;
   --bs-black: #111;
   --bs-light: #F1F1F0;
   --bs-dark: #212529;
@@ -61,6 +73,7 @@ body {
 
 body {
   letter-spacing: 0.03rem;
+  direction: rtl;
 }
 
 h1,
@@ -792,7 +805,7 @@ a {
 ------------------------------------------------------------- */
 .icon-arrow {
   position: absolute;
-  top: 50%;
+  top: 75vh;
   font-size: 2em;
   color: var(--dark-color);
   z-index: 8;
@@ -1268,6 +1281,11 @@ a {
 /*--------------------------------------------------------------
 /** Single Product
 --------------------------------------------------------------*/
+.navbar-brand img {
+  height: 45px;
+  width: 45px;
+}
+
 .single-product-template .breadcrumbs li {
   font-size: 1.5em;
   padding-right: 15px;
